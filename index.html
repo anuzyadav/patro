@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<title>Patro: Nepali and English dates together</title>
+<meta name="description" content="See the Nepali month with English dates, and change any date from one calendar to the other.">
+<meta name="author" content="Anuz Yadav">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff8ee'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23c8102e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Patro <span lang="ne">पात्रो</span></h1>
+  <p>See the Nepali month with English dates, and change any date from one calendar to the other.</p>
+</header>
+<main>
+<div id="top">
+  <section>
+    <div id="bar"><button id="back" type="button" aria-label="Month before">‹</button><h2 id="month" aria-live="polite"></h2><button id="next" type="button" aria-label="Next month">›</button></div>
+    <table id="days"></table><button id="now" type="button" class="plain">Today</button>
+  </section>
+  <section id="side"><p id="big" lang="ne"></p><p id="full"></p><p id="mark" class="small"></p></section>
+</div>
+<div class="three">
+  <section><label for="bs">Nepali date</label><input id="bs" placeholder="2072-01-12" inputmode="numeric"><p id="bsout" role="status"></p></section>
+  <section><label for="ad">English date</label><input id="ad" type="date"><p id="adout" role="status"></p></section>
+  <section><label for="born">Born on (Nepali date)</label><input id="born" placeholder="2055-06-15" inputmode="numeric"><p id="age" role="status"></p></section>
+</div>
+</main>
+<footer><a href="Guide.pdf">Read the guide</a>. Developed by <a href="https://www.instagram.com/anuzz_yadu/" rel="noopener">Anuz Yadav</a></footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

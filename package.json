@@ -1,0 +1,10 @@
+{
+  "name": "patro",
+  "version": "1.0.0",
+  "description": "Nepali and English dates together",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
